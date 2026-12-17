@@ -138,11 +138,11 @@ p { margin: 0; text-wrap: pretty; }
 .hero__photo { border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 3; background: #c9c4b6; }
 .hero__photo img { width: 100%; height: 100%; object-fit: cover; }
 .hero__badge { --ring-w: 12px; position: absolute; width: 164px; height: 164px; left: -32px; bottom: -40px; text-align: center; }
-.hero__badge b { display: block; font-size: 34px; }
+.hero__badge b { display: block; font-size: 29px; letter-spacing: -0.02em; }
 .hero__badge span { display: block; font-size: 13px; line-height: 1.25; margin: 6px auto 0; max-width: 108px; }
 @media (max-width: 767px) {
   .hero__badge { width: 128px; height: 128px; left: auto; right: 12px; bottom: -36px; --ring-w: 9px; }
-  .hero__badge b { font-size: 26px; }
+  .hero__badge b { font-size: 22px; }
   .hero__badge span { font-size: 11.5px; max-width: 86px; }
 }
 @media (min-width: 1024px) {
@@ -153,7 +153,8 @@ p { margin: 0; text-wrap: pretty; }
 .facts { display: grid; gap: var(--s5); margin-top: var(--s8); padding-top: var(--s6); border-top: 1px solid var(--line); }
 .fact b { display: block; font-size: 20px; line-height: 1.25; font-weight: 700; }
 .fact p { color: var(--ink-2); font-size: 16px; margin-top: 4px; }
-@media (min-width: 768px) { .facts { grid-template-columns: repeat(3, 1fr); gap: var(--s6); } }
+@media (min-width: 768px) { .facts { grid-template-columns: repeat(2, 1fr); gap: var(--s6); } }
+@media (min-width: 1100px) { .facts { grid-template-columns: repeat(4, 1fr); } }
 
 /* ===== Кому ===== */
 .doors { display: grid; gap: var(--s4); }
@@ -252,7 +253,6 @@ p { margin: 0; text-wrap: pretty; }
 /* ===== Доверие ===== */
 .clients { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
 @media (min-width: 768px) { .clients { grid-template-columns: repeat(3, 1fr); } }
-@media (min-width: 1100px) { .clients { grid-template-columns: repeat(5, 1fr); } }
 .clients li { background: var(--white); display: grid; place-items: center; min-height: 148px; padding: var(--s4); }
 .clients img { max-width: 100%; height: auto; object-fit: contain; }
 @media (max-width: 767px) { .clients li { min-height: 112px; } .clients img { max-height: 60px; width: auto; } }
